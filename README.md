@@ -1,6 +1,6 @@
 # RUDP Emulator – Architecture Showcase
 
-[![RUDP Architecture CI](https://github.com)](https://github.com)
+[![RUDP Architecture CI](https://github.com/ekatmoz88-alt/rudp-architecture-showcase/actions/workflows/ci.yml/badge.svg)](https://github.com/ekatmoz88-alt/rudp-architecture-showcase/actions/workflows/ci.yml)
 
 
 ## Overview
